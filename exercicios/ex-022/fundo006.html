@@ -3,20 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Fundo Fixo de Tela</title>
     <style>
         body {
             height: 100vh;
-            background-color: black;
+            /*background-color: black;
             background-image: url(imagens/wallpaper002.jpg);
             background-position: center center;
-            background-repeat: no-repeat;
             background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;*/
+
+            /* Shorthand - background (Usa-se nessa ordem)
+                color > image > position > / size > repeat >  attachement
+            */
+
+            background: black url('imagens/wallpaper002.jpg') center center / cover no-repeat fixed;
         }
 
         main {
             background-color: white;
-            width: 400px;
+            max-width: 400px;
             padding: 10px;
             margin: auto;
             border: 1px solid gray;
@@ -28,9 +35,17 @@
     <main>
         <h1>Teste de Imagem de Fundo</h1>
         <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dignissimos sed optio repudiandae, officia reprehenderit ex, sit laudantium laborum quaerat quod quo molestias accusamus dolore a animi ut eum iste? Debitis? Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quisquam exercitationem nesciunt tempore accusantium debitis magnam ut, libero odio ducimus similique voluptate facere autem esse accusamus nemo vitae fugit aut! Sint!
-            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facere alias cumque fugit voluptatibus libero totam saepe atque, ut recusandae dolore optio neque vero dolorem quae, cupiditate voluptatum minima, velit illum.
-
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos omnis voluptas aliquam est totam placeat in incidunt ipsum, debitis facilis earum ut? Cupiditate eos inventore odit, adipisci neque deserunt culpa?
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facere alias cumque fugit voluptatibus libero totam saepe atque, ut recusandae dolore optio neque vero dolorem quae, cupiditate voluptatum minima, velit illum.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos omnis voluptas aliquam est totam placeat in incidunt ipsum, debitis facilis earum ut? Cupiditate eos inventore odit, adipisci neque deserunt culpa?
+        </p>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis quidem odio deserunt vel perferendis. Reprehenderit cum aliquid, doloremque quos soluta quasi aspernatur qui harum possimus sapiente voluptatum, molestiae modi aut. Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae obcaecati suscipit eligendi beatae, eius aut consequatur incidunt iure ex impedit tempore. Autem sapiente est itaque illum? Officia numquam labore consectetur.
+        </p>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus sunt optio incidunt sint id fugit, veritatis dolorem praesentium a in possimus error recusandae provident quasi corporis consequuntur magni quod eligendi! Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores consectetur nihil culpa porro a tempore at voluptates. Atque animi pariatur, officia, explicabo quis rerum quas labore perspiciatis, laudantium soluta dolor? Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla expedita placeat laborum fuga? Inventore hic et veniam quod quibusdam aperiam nam voluptate, velit fugit tempora optio nihil eum itaque provident.
+        </p>
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eligendi ea similique, officia dolores commodi adipisci eaque optio sunt, explicabo cumque placeat, harum reiciendis ratione saepe aliquam! Voluptatem hic incidunt ipsa?
         </p>
     </main>
 </body>
