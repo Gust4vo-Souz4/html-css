@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astronauta no Espaço</title>
+    <style>
+        body {
+            margin: 0px;
+        }
+
+        #container {
+            background: black url(imagens/espaco.jpg) center / cover no-repeat fixed;
+            position: relative;
+            height: 100vh;
+        }
+
+        #conteudo {
+            background: url(imagens/astronauta.png) center / contain no-repeat;
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            max-width: 90vw;
+            max-height: 90vh;
+            
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+        }
+    </style>
+</head>
+<body>
+    <section id="container">
+        <article id="conteudo"></article>
+    </section>
+</body>
+</html>
