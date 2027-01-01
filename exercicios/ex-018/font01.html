@@ -5,26 +5,33 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fontes com Google Fonts</title>
     <style>
-@import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Fredericka+the+Great&display=swap');
 
-@import url('https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;700&display=swap');
+        body {
+            font: 16px 'Work Sans', Arial, Verdana, sans-serif; 
+            color: black;
+        } 
 
-body {
-    font: normal 16px 'Work Sans', sans-serif; 
-} 
-h1 {
-    font-family: 'Kaushan Script', serif;
-    font-size: 2em;
-}
-h2 {
-    font-family: 'Kaushan Script', serif;
-    font-size: 1.5em;
-}
-</style>
+        h1 {
+            font: 3em 'Fredericka the Great', cursive;
+        }
+
+        h2 {
+            font: bold 1.5em 'Kaushan Script', serif;
+        }
+
+        /* Ordem da shorthand font: 
+            style > variant > weight > stretch > size/[line-height] > family
+        */
+    </style>
 </head>
 <body>
     <h1>Título</h1>
+    
     <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quia dicta animi totam explicabo aut saepe cupiditate eveniet error odit fuga laudantium, amet voluptates doloremque est id neque quibusdam, blanditiis maxime.</p>
+    
     <h2>Subtítulo</h2>
     <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quia dicta animi totam explicabo aut saepe cupiditate eveniet error odit fuga laudantium, amet voluptates doloremque est id neque quibusdam, blanditiis maxime. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Provident, libero? Illum quis maxime voluptates corrupti expedita fuga amet praesentium consequuntur qui neque! Dicta suscipit laboriosam eius nostrum, quasi explicabo molestiae.</p>
 </body>
